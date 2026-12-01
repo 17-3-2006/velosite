@@ -1,0 +1,708 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Eurofly Test &amp; Training Centre Pvt. Ltd. | Global Workforce &amp; Trade Certification</title>
+  <meta name="description" content="Eurofly Test & Training Centre Private Limited (CIN: U78100UP2026PTC254303), Baitalpur, Deoria. Practical trade testing & skill certification for Europe & Gulf mobilization." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            obsidian: { DEFAULT: '#061121', card: '#0C1B33', border: '#1B3154' },
+            flare: { DEFAULT: '#F97316', hover: '#EA580C', glow: '#FB923C' },
+            azure: { DEFAULT: '#38BDF8', deep: '#0284C7' }
+          },
+          fontFamily: {
+            display: ['"Montserrat"', 'sans-serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body { background-color: #061121; color: #F8FAFC; }
+
+    /* 3D Perspective & Glossy Card Tilt */
+    .tilt-card {
+      transform-style: preserve-3d;
+      transition: transform 0.18s ease-out, box-shadow 0.3s ease;
+      will-change: transform;
+    }
+    .tilt-inner { transform: translateZ(24px); }
+    .card-shine {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background: radial-gradient(circle at var(--mx, 50%) var(--my, 50%), rgba(255,255,255,0.18), transparent 55%);
+      opacity: 0;
+      transition: opacity 0.25s ease;
+    }
+    .tilt-card:hover .card-shine { opacity: 1; }
+
+    /* Entrance & Float Animations */
+    @keyframes fadeSlideUp {
+      from { opacity: 0; transform: translateY(32px) scale(0.98); }
+      to { opacity: 1; transform: translateY(0) scale(1); }
+    }
+    @keyframes float3D {
+      0%, 100% { transform: translateY(0px) rotateX(0deg); }
+      50% { transform: translateY(-8px) rotateX(2deg); }
+    }
+    @keyframes marquee {
+      0% { transform: translateX(0%); }
+      100% { transform: translateX(-50%); }
+    }
+    .hero-stagger-1 { opacity: 0; animation: fadeSlideUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.1s forwards; }
+    .hero-stagger-2 { opacity: 0; animation: fadeSlideUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.25s forwards; }
+    .hero-stagger-3 { opacity: 0; animation: fadeSlideUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.4s forwards; }
+    .float-3d { animation: float3D 6s ease-in-out infinite; }
+    .marquee-track { display: flex; width: max-content; animation: marquee 30s linear infinite; }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1), transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+</head>
+<body class="font-sans antialiased overflow-x-hidden selection:bg-flare selection:text-white">
+
+  <!-- Sticky Glassmorphic Navbar -->
+  <header class="fixed top-0 inset-x-0 z-50 bg-obsidian/80 backdrop-blur-xl border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3.5 flex items-center justify-between gap-6">
+      <a href="#" class="flex items-center gap-3 shrink-0">
+        <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-flare to-amber-500 text-obsidian font-display font-black text-lg flex items-center justify-center shadow-lg shadow-flare/25 shrink-0">
+          EF
+        </div>
+        <div>
+          <span class="font-display text-base sm:text-lg font-extrabold tracking-wider text-white uppercase block leading-none whitespace-nowrap">
+            EUROFLY
+          </span>
+          <span class="text-[10px] font-semibold text-azure tracking-widest uppercase block mt-0.5 whitespace-nowrap">
+            Test &amp; Training Centre Pvt. Ltd.
+          </span>
+        </div>
+      </a>
+
+      <nav class="hidden lg:flex items-center gap-7 text-xs font-bold uppercase tracking-wider text-slate-300">
+        <a href="#about" class="hover:text-white whitespace-nowrap transition">About Us</a>
+        <a href="#trades" class="hover:text-white whitespace-nowrap transition">Explore Trades</a>
+        <a href="#partnerships" class="hover:text-white whitespace-nowrap transition">Global Partnerships</a>
+        <a href="#leadership" class="hover:text-white whitespace-nowrap transition">Credentials</a>
+      </nav>
+
+      <div class="flex items-center gap-3 shrink-0">
+        <a href="#register" class="bg-flare hover:bg-flare-hover text-white text-xs font-bold uppercase tracking-wider px-5 py-2.5 rounded-full shadow-lg shadow-flare/30 transition whitespace-nowrap">
+          Partner With Us →
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- SECTION 01: Full-Bleed Dramatic Dark Hero (Matching Sample 1) -->
+  <section class="relative min-h-screen flex items-center pt-20 pb-16 overflow-hidden">
+    <!-- Dramatic Welding Background -->
+    <img src="https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=1800&q=85"
+         alt="Industrial Welder Sparks" referrerpolicy="no-referrer"
+         class="absolute inset-0 w-full h-full object-cover object-center scale-105" />
+    <!-- Cinematic Dark Navy Vignette -->
+    <div class="absolute inset-0 bg-gradient-to-r from-obsidian via-obsidian/85 to-obsidian/45"></div>
+    <div class="absolute inset-0 bg-gradient-to-t from-obsidian via-transparent to-obsidian/60"></div>
+
+    <!-- Animated Glowing Spark Particles Canvas -->
+    <canvas id="spark-canvas" class="absolute inset-0 w-full h-full pointer-events-none opacity-80"></canvas>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 w-full grid lg:grid-cols-12 gap-12 items-center">
+      <div class="lg:col-span-8 space-y-6">
+        <div class="hero-stagger-1 inline-flex items-center gap-2.5 bg-white/10 border border-white/15 backdrop-blur-md px-4 py-1.5 rounded-full text-xs font-bold uppercase tracking-widest text-flare-glow">
+          <span class="w-2 h-2 rounded-full bg-flare animate-ping"></span>
+          Govt. Registered Pvt. Ltd. • Baitalpur, Deoria (U.P.)
+        </div>
+
+        <h1 class="hero-stagger-2 font-display text-4xl sm:text-6xl lg:text-7xl font-black uppercase tracking-tight leading-[1.03] text-white">
+          INDIA’S SKILLED WORKFORCE. <br />
+          <span class="text-transparent bg-clip-text bg-gradient-to-r from-flare-glow via-amber-300 to-azure">THE WORLD’S OPPORTUNITIES.</span>
+        </h1>
+
+        <p class="hero-stagger-3 text-slate-300 text-base sm:text-xl max-w-2xl leading-relaxed">
+          Professional Trade Testing, Practical Skill Certification &amp; Overseas Workforce Readiness for <strong>Europe &amp; Gulf Employers</strong>.
+        </p>
+
+        <div class="hero-stagger-3 flex flex-wrap items-center gap-4 pt-2">
+          <a href="#trades" class="bg-flare hover:bg-flare-hover text-white font-bold px-8 py-4 rounded-full shadow-xl shadow-flare/30 transition transform hover:-translate-y-0.5 text-sm uppercase tracking-wider">
+            Explore Our Trades →
+          </a>
+          <a href="#register" class="bg-white/10 hover:bg-white/20 border border-white/25 backdrop-blur-md text-white font-bold px-7 py-4 rounded-full transition text-sm uppercase tracking-wider">
+            Partner With Us
+          </a>
+        </div>
+      </div>
+
+      <!-- 3D Floating Glass Verification Card -->
+      <div class="lg:col-span-4 hidden lg:block hero-stagger-3">
+        <div class="tilt-card float-3d relative bg-obsidian-card/80 backdrop-blur-xl border border-white/15 rounded-3xl p-7 shadow-2xl">
+          <div class="card-shine rounded-3xl"></div>
+          <div class="tilt-inner space-y-5">
+            <div class="flex items-center justify-between border-b border-white/10 pb-4">
+              <span class="text-xs font-bold uppercase tracking-widest text-azure">Verified Centre</span>
+              <span class="bg-emerald-500/20 text-emerald-300 border border-emerald-400/30 text-[11px] font-bold px-3 py-1 rounded-full">Active 2026</span>
+            </div>
+            <div>
+              <p class="text-xs text-slate-400 uppercase tracking-wider">CIN Registration</p>
+              <p class="font-display text-lg font-bold text-white mt-0.5">U78100UP2026PTC254303</p>
+            </div>
+            <div class="grid grid-cols-2 gap-3 pt-1">
+              <div class="bg-white/5 border border-white/10 rounded-2xl p-3.5">
+                <p class="font-display text-2xl font-black text-flare-glow"><span class="counter" data-target="20">0</span>+</p>
+                <p class="text-[11px] text-slate-300 mt-0.5">Trade Categories</p>
+              </div>
+              <div class="bg-white/5 border border-white/10 rounded-2xl p-3.5">
+                <p class="font-display text-2xl font-black text-azure"><span class="counter" data-target="100">0</span>%</p>
+                <p class="text-[11px] text-slate-300 mt-0.5">Practical Bay Test</p>
+              </div>
+            </div>
+            <p class="text-xs text-slate-300 leading-relaxed border-t border-white/10 pt-3">
+              📍 Deoria–Gorakhpur Industrial Recruitment Corridor
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Destination Marquee -->
+  <div class="bg-gradient-to-r from-obsidian-card via-slate-900 to-obsidian-card border-y border-white/10 py-3.5 overflow-hidden">
+    <div class="marquee-track font-display text-xs sm:text-sm font-bold tracking-[0.22em] uppercase text-slate-300">
+      <span class="mx-6 text-azure">🌍 EUROPE MOBILIZATION</span>
+      <span class="mx-6 text-flare">★</span>
+      <span class="mx-6">🇦🇪 UAE</span>
+      <span class="mx-6 text-flare">★</span>
+      <span class="mx-6">🇸🇦 SAUDI ARABIA</span>
+      <span class="mx-6 text-flare">★</span>
+      <span class="mx-6">🇶🇦 QATAR</span>
+      <span class="mx-6 text-flare">★</span>
+      <span class="mx-6">🇴🇲 OMAN</span>
+      <span class="mx-6 text-flare">★</span>
+      <span class="mx-6">🇰🇼 KUWAIT</span>
+      <span class="mx-6 text-flare">★</span>
+      <span class="mx-6">🇵🇱 POLAND &amp; ROMANIA</span>
+      <span class="mx-6 text-flare">★</span>
+      <span class="mx-6 text-azure">🌍 EUROPE MOBILIZATION</span>
+      <span class="mx-6 text-flare">★</span>
+      <span class="mx-6">🇦🇪 UAE</span>
+      <span class="mx-6 text-flare">★</span>
+      <span class="mx-6">🇸🇦 SAUDI ARABIA</span>
+      <span class="mx-6 text-flare">★</span>
+      <span class="mx-6">🇶🇦 QATAR</span>
+      <span class="mx-6 text-flare">★</span>
+      <span class="mx-6">🇴🇲 OMAN</span>
+      <span class="mx-6 text-flare">★</span>
+      <span class="mx-6">🇰🇼 KUWAIT</span>
+      <span class="mx-6 text-flare">★</span>
+      <span class="mx-6">🇵🇱 POLAND &amp; ROMANIA</span>
+      <span class="mx-6 text-flare">★</span>
+    </div>
+  </div>
+
+  <!-- SECTION 02: About Eurofly (Matching Sample 2) -->
+  <section id="about" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 sm:py-24">
+    <div class="grid lg:grid-cols-12 gap-12 items-center">
+      <div class="lg:col-span-7 reveal">
+        <div class="tilt-card relative rounded-3xl overflow-hidden border border-white/15 shadow-2xl group">
+          <div class="card-shine"></div>
+          <img src="https://images.pexels.com/photos/1216589/pexels-photo-1216589.jpeg?auto=compress&cs=tinysrgb&w=1200"
+               alt="Practical Engineering Training & Assessment" referrerpolicy="no-referrer"
+               class="w-full h-[380px] sm:h-[440px] object-cover group-hover:scale-105 transition duration-700" />
+          <div class="absolute inset-0 bg-gradient-to-t from-obsidian via-obsidian/20 to-transparent"></div>
+          <div class="absolute bottom-6 left-6 right-6 flex flex-wrap items-center justify-between gap-4 tilt-inner">
+            <div class="bg-white text-obsidian px-4 py-2 rounded-full text-xs font-extrabold uppercase tracking-wider shadow-lg">
+              ✓ Hands-On Workshop Evaluation
+            </div>
+            <span class="text-xs font-semibold text-slate-200 bg-obsidian/70 backdrop-blur-md px-3.5 py-2 rounded-full border border-white/15">
+              Safety Helmets • Real Industrial Tools
+            </span>
+          </div>
+        </div>
+      </div>
+
+      <div class="lg:col-span-5 space-y-6 reveal">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-[0.2em] text-flare-glow">Section 02 • About Eurofly</span>
+          <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-white mt-2 leading-tight">
+            Bridging Indian Talent With Global Industry Standards
+          </h2>
+        </div>
+
+        <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
+          Located in <strong>Baitalpur, Deoria (U.P.)</strong>, <strong>Eurofly Test &amp; Training Centre Private Limited</strong> conducts rigorous practical trade tests, hands-on upskilling, and transparent grading for skilled technicians heading to Gulf and European projects.
+        </p>
+
+        <div class="space-y-3 pt-2">
+          <div class="flex items-start gap-3.5 bg-obsidian-card border border-obsidian-border rounded-2xl p-4">
+            <span class="text-flare text-xl">⚡</span>
+            <div>
+              <h3 class="font-bold text-sm text-white">Live Practical Bays &amp; Testing Tools</h3>
+              <p class="text-xs text-slate-400 mt-0.5">Individual welding booths, electrical DB panels, pipe fit-up rigs, and heavy machinery tracks.</p>
+            </div>
+          </div>
+          <div class="flex items-start gap-3.5 bg-obsidian-card border border-obsidian-border rounded-2xl p-4">
+            <span class="text-azure text-xl">📋</span>
+            <div>
+              <h3 class="font-bold text-sm text-white">Delegate-Ready Interview Facilities</h3>
+              <p class="text-xs text-slate-400 mt-0.5">Dedicated AC interview cabins, live HD video test streaming, and same-day candidate scorecards.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 03: Explore Our Trades (3D Tilt Photo Cards matching Sample 3) -->
+  <section id="trades" class="bg-obsidian-card/50 border-y border-white/10 py-20 sm:py-24">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10 reveal">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-[0.2em] text-flare-glow">Section 03 • Practical Labs</span>
+          <h2 class="font-display text-3xl sm:text-5xl font-extrabold text-white mt-1">Explore Our Trades</h2>
+        </div>
+
+        <!-- Category Filter Tabs -->
+        <div class="flex flex-wrap gap-2">
+          <button onclick="filterTrades('All', this)" class="trade-tab bg-flare text-white text-xs font-bold px-4 py-2.5 rounded-full cursor-pointer transition">All Trades</button>
+          <button onclick="filterTrades('Welding & Piping', this)" class="trade-tab bg-white/10 text-slate-300 hover:bg-white/20 text-xs font-bold px-4 py-2.5 rounded-full cursor-pointer transition">Welding &amp; Piping</button>
+          <button onclick="filterTrades('Electrical & MEP', this)" class="trade-tab bg-white/10 text-slate-300 hover:bg-white/20 text-xs font-bold px-4 py-2.5 rounded-full cursor-pointer transition">Electrical &amp; MEP</button>
+          <button onclick="filterTrades('Heavy & Civil', this)" class="trade-tab bg-white/10 text-slate-300 hover:bg-white/20 text-xs font-bold px-4 py-2.5 rounded-full cursor-pointer transition">Heavy &amp; Civil</button>
+        </div>
+      </div>
+
+      <!-- 3D Photo Cards Grid -->
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-7">
+
+        <!-- Card 1: Welding -->
+        <article data-cat="Welding & Piping" onclick="selectTrade('TIG / MIG / ARC Welding (3G / 6G)')" class="trade-card reveal tilt-card relative h-80 rounded-3xl overflow-hidden border border-white/15 shadow-2xl cursor-pointer group">
+          <img src="https://images.unsplash.com/photo-1581626221838-9715c0e06049?auto=format&fit=crop&w=900&q=80" alt="Welding" referrerpolicy="no-referrer" class="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition duration-700" />
+          <div class="absolute inset-0 bg-gradient-to-t from-obsidian via-obsidian/45 to-transparent"></div>
+          <div class="card-shine"></div>
+          <div class="relative z-10 h-full p-6 flex flex-col justify-between tilt-inner">
+            <div class="flex justify-between items-center">
+              <span class="bg-flare text-white text-[10px] font-bold uppercase tracking-wider px-3 py-1 rounded-full">3G / 6G Certified</span>
+              <span class="w-9 h-9 rounded-full bg-white/15 backdrop-blur-md flex items-center justify-center text-white text-sm group-hover:bg-flare transition">↗</span>
+            </div>
+            <div>
+              <h3 class="font-display text-2xl font-extrabold text-white">Welding</h3>
+              <p class="text-xs text-slate-300 mt-1">TIG, MIG &amp; ARC pipe/plate welding tested for X-ray &amp; international standards.</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 2: Electrical -->
+        <article data-cat="Electrical & MEP" onclick="selectTrade('Industrial Electrician & Panel Wiring')" class="trade-card reveal tilt-card relative h-80 rounded-3xl overflow-hidden border border-white/15 shadow-2xl cursor-pointer group">
+          <img src="https://images.unsplash.com/photo-1758101755915-462eddc23f57?auto=format&fit=crop&w=900&q=80" alt="Electrical" referrerpolicy="no-referrer" class="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition duration-700" />
+          <div class="absolute inset-0 bg-gradient-to-t from-obsidian via-obsidian/45 to-transparent"></div>
+          <div class="card-shine"></div>
+          <div class="relative z-10 h-full p-6 flex flex-col justify-between tilt-inner">
+            <div class="flex justify-between items-center">
+              <span class="bg-azure-deep text-white text-[10px] font-bold uppercase tracking-wider px-3 py-1 rounded-full">DB &amp; Industrial</span>
+              <span class="w-9 h-9 rounded-full bg-white/15 backdrop-blur-md flex items-center justify-center text-white text-sm group-hover:bg-flare transition">↗</span>
+            </div>
+            <div>
+              <h3 class="font-display text-2xl font-extrabold text-white">Electrical</h3>
+              <p class="text-xs text-slate-300 mt-1">Control panels, DB dressing, cable glanding, motor starters &amp; fault testing.</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 3: Pipe Fitting -->
+        <article data-cat="Welding & Piping" onclick="selectTrade('Pipe Fitter & Industrial Fabrication')" class="trade-card reveal tilt-card relative h-80 rounded-3xl overflow-hidden border border-white/15 shadow-2xl cursor-pointer group">
+          <img src="https://images.unsplash.com/photo-1688227900052-29065a8b942f?auto=format&fit=crop&w=900&q=80" alt="Pipe Fitting" referrerpolicy="no-referrer" class="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition duration-700" />
+          <div class="absolute inset-0 bg-gradient-to-t from-obsidian via-obsidian/45 to-transparent"></div>
+          <div class="card-shine"></div>
+          <div class="relative z-10 h-full p-6 flex flex-col justify-between tilt-inner">
+            <div class="flex justify-between items-center">
+              <span class="bg-flare text-white text-[10px] font-bold uppercase tracking-wider px-3 py-1 rounded-full">Isometric &amp; Flanges</span>
+              <span class="w-9 h-9 rounded-full bg-white/15 backdrop-blur-md flex items-center justify-center text-white text-sm group-hover:bg-flare transition">↗</span>
+            </div>
+            <div>
+              <h3 class="font-display text-2xl font-extrabold text-white">Pipe Fitting</h3>
+              <p class="text-xs text-slate-300 mt-1">Isometric drawing reading, flange alignment, templating &amp; structural fit-up.</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 4: Heavy Equipment -->
+        <article data-cat="Heavy & Civil" onclick="selectTrade('Heavy Equipment Operator & Driver')" class="trade-card reveal tilt-card relative h-80 rounded-3xl overflow-hidden border border-white/15 shadow-2xl cursor-pointer group">
+          <img src="https://images.unsplash.com/photo-1554769945-af468c934022?auto=format&fit=crop&w=900&q=80" alt="Heavy Equipment" referrerpolicy="no-referrer" class="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition duration-700" />
+          <div class="absolute inset-0 bg-gradient-to-t from-obsidian via-obsidian/45 to-transparent"></div>
+          <div class="card-shine"></div>
+          <div class="relative z-10 h-full p-6 flex flex-col justify-between tilt-inner">
+            <div class="flex justify-between items-center">
+              <span class="bg-amber-500 text-obsidian text-[10px] font-bold uppercase tracking-wider px-3 py-1 rounded-full">Machinery &amp; Trailers</span>
+              <span class="w-9 h-9 rounded-full bg-white/15 backdrop-blur-md flex items-center justify-center text-white text-sm group-hover:bg-flare transition">↗</span>
+            </div>
+            <div>
+              <h3 class="font-display text-2xl font-extrabold text-white">Heavy Equipment</h3>
+              <p class="text-xs text-slate-300 mt-1">Excavator, crane, forklift operators &amp; heavy trailer drivers tested on track.</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 5: HVAC & Plumbing -->
+        <article data-cat="Electrical & MEP" onclick="selectTrade('HVAC, Ducting & Plumbing Technician')" class="trade-card reveal tilt-card relative h-80 rounded-3xl overflow-hidden border border-white/15 shadow-2xl cursor-pointer group">
+          <img src="https://images.pexels.com/photos/5691642/pexels-photo-5691642.jpeg?auto=compress&cs=tinysrgb&w=900" alt="HVAC & Plumbing" referrerpolicy="no-referrer" class="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition duration-700" />
+          <div class="absolute inset-0 bg-gradient-to-t from-obsidian via-obsidian/45 to-transparent"></div>
+          <div class="card-shine"></div>
+          <div class="relative z-10 h-full p-6 flex flex-col justify-between tilt-inner">
+            <div class="flex justify-between items-center">
+              <span class="bg-azure-deep text-white text-[10px] font-bold uppercase tracking-wider px-3 py-1 rounded-full">MEP Systems</span>
+              <span class="w-9 h-9 rounded-full bg-white/15 backdrop-blur-md flex items-center justify-center text-white text-sm group-hover:bg-flare transition">↗</span>
+            </div>
+            <div>
+              <h3 class="font-display text-2xl font-extrabold text-white">HVAC &amp; Plumbing</h3>
+              <p class="text-xs text-slate-300 mt-1">Copper brazing, GI ducting, PPR/PVC piping, chillers &amp; AC maintenance.</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 6: Civil & Scaffolding -->
+        <article data-cat="Heavy & Civil" onclick="selectTrade('Civil, Steel Fixer, Mason & Scaffolder')" class="trade-card reveal tilt-card relative h-80 rounded-3xl overflow-hidden border border-white/15 shadow-2xl cursor-pointer group">
+          <img src="https://images.pexels.com/photos/159306/construction-site-build-construction-work-159306.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Civil & Scaffolding" referrerpolicy="no-referrer" class="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition duration-700" />
+          <div class="absolute inset-0 bg-gradient-to-t from-obsidian via-obsidian/45 to-transparent"></div>
+          <div class="card-shine"></div>
+          <div class="relative z-10 h-full p-6 flex flex-col justify-between tilt-inner">
+            <div class="flex justify-between items-center">
+              <span class="bg-emerald-600 text-white text-[10px] font-bold uppercase tracking-wider px-3 py-1 rounded-full">Construction Yard</span>
+              <span class="w-9 h-9 rounded-full bg-white/15 backdrop-blur-md flex items-center justify-center text-white text-sm group-hover:bg-flare transition">↗</span>
+            </div>
+            <div>
+              <h3 class="font-display text-2xl font-extrabold text-white">Civil &amp; Scaffolding</h3>
+              <p class="text-xs text-slate-300 mt-1">Steel fixing, shuttering carpentry, tile/block masonry &amp; tube scaffolding.</p>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 04: International Employer Partnerships (Animated Global Flight Arcs + Executive Meeting matching Sample 4) -->
+  <section id="partnerships" class="relative py-20 sm:py-24 overflow-hidden">
+    <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1800&q=80"
+         alt="Global Employer Network" referrerpolicy="no-referrer"
+         class="absolute inset-0 w-full h-full object-cover opacity-35" />
+    <div class="absolute inset-0 bg-gradient-to-b from-obsidian via-obsidian/80 to-obsidian"></div>
+
+    <!-- Live Animated Arcs Canvas -->
+    <canvas id="globe-canvas" class="absolute inset-0 w-full h-full pointer-events-none"></canvas>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 grid lg:grid-cols-12 gap-12 items-center">
+      <div class="lg:col-span-6 space-y-6 reveal">
+        <span class="text-xs font-bold uppercase tracking-[0.2em] text-azure">Section 04 • Global Mobility</span>
+        <h2 class="font-display text-3xl sm:text-5xl font-extrabold text-white leading-tight">
+          International Employer Partnerships
+        </h2>
+        <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
+          From our Baitalpur assessment campus, we connect vetted Eastern UP &amp; Bihar tradesmen with overseas EPC contractors, manufacturing plants, and MEA-licensed recruiting agencies across the <strong>Middle East &amp; Europe</strong>.
+        </p>
+
+        <div class="flex flex-wrap gap-2.5 pt-1">
+          <span class="bg-white/10 border border-white/15 px-3.5 py-2 rounded-xl text-xs font-bold">🇦🇪 Dubai / Abu Dhabi</span>
+          <span class="bg-white/10 border border-white/15 px-3.5 py-2 rounded-xl text-xs font-bold">🇸🇦 Riyadh / Dammam</span>
+          <span class="bg-white/10 border border-white/15 px-3.5 py-2 rounded-xl text-xs font-bold">🇶🇦 Doha</span>
+          <span class="bg-white/10 border border-white/15 px-3.5 py-2 rounded-xl text-xs font-bold">🇵🇱 Poland</span>
+          <span class="bg-white/10 border border-white/15 px-3.5 py-2 rounded-xl text-xs font-bold">🇷🇴 Romania</span>
+          <span class="bg-white/10 border border-white/15 px-3.5 py-2 rounded-xl text-xs font-bold">🇩🇪 Germany</span>
+        </div>
+
+        <div class="grid sm:grid-cols-2 gap-4 pt-2 text-xs">
+          <div class="bg-obsidian-card/90 border border-obsidian-border rounded-2xl p-4">
+            <strong class="text-flare-glow block text-sm mb-1">50–150+ Candidates / Day</strong>
+            Streamlined batch testing with tool bays &amp; client interview cabins.
+          </div>
+          <div class="bg-obsidian-card/90 border border-obsidian-border rounded-2xl p-4">
+            <strong class="text-azure block text-sm mb-1">Live Video &amp; Grading Reports</strong>
+            Remote technical evaluations streamed directly to overseas HR teams.
+          </div>
+        </div>
+      </div>
+
+      <!-- Executive Partnership Visual Card -->
+      <div class="lg:col-span-6 reveal">
+        <div class="tilt-card relative rounded-3xl overflow-hidden border border-white/20 shadow-2xl">
+          <div class="card-shine"></div>
+          <img src="https://images.unsplash.com/photo-1556761175-129418cb2dfe?auto=format&fit=crop&w=1000&q=80"
+               alt="International Employer Briefings" referrerpolicy="no-referrer"
+               class="w-full h-80 sm:h-96 object-cover" />
+          <div class="absolute inset-0 bg-gradient-to-t from-obsidian via-obsidian/30 to-transparent"></div>
+          <div class="absolute bottom-6 left-6 right-6 tilt-inner">
+            <span class="bg-flare text-white text-[10px] font-extrabold uppercase tracking-widest px-3 py-1 rounded-full">For Foreign Delegations</span>
+            <h3 class="font-display text-2xl font-bold text-white mt-2">Host Your Next Bulk Trade Drive at Eurofly</h3>
+            <p class="text-xs text-slate-300 mt-1">Full logistics, pre-screened trade pools &amp; grading sheets under one roof.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Leadership & Registration Form -->
+  <section id="register" class="bg-obsidian-card border-t border-white/10 py-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-10 items-start">
+
+      <div id="leadership" class="lg:col-span-5 space-y-6 reveal">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-[0.2em] text-flare-glow">Corporate Credentials</span>
+          <h2 class="font-display text-3xl font-extrabold text-white mt-1">Registered Governance &amp; Leadership</h2>
+        </div>
+
+        <div class="bg-obsidian border border-obsidian-border rounded-3xl p-6 space-y-4">
+          <div class="border-b border-white/10 pb-3">
+            <p class="font-bold text-sm text-white">EUROFLY TEST &amp; TRAINING CENTRE PRIVATE LIMITED</p>
+            <p class="text-xs text-azure mt-0.5">CIN: U78100UP2026PTC254303 • RoC Uttar Pradesh</p>
+          </div>
+
+          <div>
+            <p class="text-[11px] font-bold uppercase tracking-wider text-slate-400 mb-2.5">Board of Directors</p>
+            <ul class="space-y-2.5 text-sm text-slate-200">
+              <li class="flex justify-between"><span><strong>Akhilesh Chaurasia</strong></span><span class="text-xs text-flare-glow font-semibold">Managing Director</span></li>
+              <li class="flex justify-between"><span><strong>Km Priyanka Chaurasiya</strong></span><span class="text-xs text-flare-glow font-semibold">Managing Director</span></li>
+              <li class="flex justify-between"><span><strong>Sandeep Chaurasiya</strong></span><span class="text-xs text-slate-400 font-semibold">Director</span></li>
+            </ul>
+          </div>
+
+          <div class="border-t border-white/10 pt-3 text-xs text-slate-400 space-y-1.5">
+            <p><strong class="text-slate-200">Address:</strong> Gobindpur, Baitalpur, Barpar, Deoria Sadar, Deoria, U.P. – 274201</p>
+            <p><strong class="text-slate-200">Email:</strong> <a href="mailto:eurofly87@gmail.com" class="text-azure underline">eurofly87@gmail.com</a></p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Glass Form -->
+      <div class="lg:col-span-7 bg-obsidian border border-obsidian-border rounded-3xl p-6 sm:p-9 shadow-2xl reveal">
+        <div class="flex gap-2 mb-6 bg-white/5 p-1.5 rounded-xl border border-white/10">
+          <button type="button" onclick="setMode('candidate', this)" class="mode-btn flex-1 bg-flare text-white text-xs sm:text-sm font-bold py-2.5 rounded-lg cursor-pointer transition">Candidate Trade Test</button>
+          <button type="button" onclick="setMode('agency', this)" class="mode-btn flex-1 text-slate-300 text-xs sm:text-sm font-bold py-2.5 rounded-lg cursor-pointer transition">HR Agency / Employer</button>
+        </div>
+
+        <h3 id="form-title" class="font-display text-2xl font-extrabold text-white mb-1">Book Your Trade Test Slot</h3>
+        <p id="form-subtitle" class="text-xs text-slate-400 mb-5">Send your trade details directly to our Deoria assessment desk.</p>
+
+        <form onsubmit="submitForm(event)" class="space-y-4">
+          <div class="grid sm:grid-cols-2 gap-4">
+            <input id="f-name" required type="text" placeholder="Full Name / Agency Name" class="w-full bg-obsidian-card border border-obsidian-border text-white placeholder-slate-400 rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-flare" />
+            <input id="f-phone" required type="tel" placeholder="Mobile / WhatsApp Number" class="w-full bg-obsidian-card border border-obsidian-border text-white placeholder-slate-400 rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-flare" />
+          </div>
+          <div class="grid sm:grid-cols-2 gap-4">
+            <input id="f-trade" required type="text" placeholder="Trade (e.g., 6G Welder, Electrician)" class="w-full bg-obsidian-card border border-obsidian-border text-white placeholder-slate-400 rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-flare" />
+            <select id="f-region" class="w-full bg-obsidian-card border border-obsidian-border text-white rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-flare">
+              <option value="Europe">Target Region: Europe</option>
+              <option value="Gulf Countries (UAE/KSA/Qatar)">Target Region: Gulf (UAE / KSA / Qatar)</option>
+              <option value="Skill Training Only">Skill Training / Upgrade</option>
+            </select>
+          </div>
+          <textarea id="f-notes" rows="3" placeholder="Experience years, passport status, or delegation batch size..." class="w-full bg-obsidian-card border border-obsidian-border text-white placeholder-slate-400 rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-flare"></textarea>
+
+          <button type="submit" class="w-full bg-flare hover:bg-flare-hover text-white font-bold py-4 rounded-xl transition cursor-pointer text-sm uppercase tracking-wider shadow-lg shadow-flare/25">
+            Send Inquiry to Eurofly (eurofly87@gmail.com) →
+          </button>
+        </form>
+
+        <div id="form-success" class="hidden mt-4 bg-emerald-500/15 border border-emerald-400/30 text-emerald-300 text-xs font-semibold p-4 rounded-xl">
+          ✓ Your inquiry is ready in your email app! Direct email: <strong>eurofly87@gmail.com</strong>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-obsidian py-8 border-t border-white/10 text-xs text-slate-400">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row justify-between items-center gap-3">
+      <p>© 2026 Eurofly Test &amp; Training Centre Private Limited (CIN: U78100UP2026PTC254303).</p>
+      <p>Baitalpur, Deoria, U.P. • <a href="mailto:eurofly87@gmail.com" class="text-azure hover:underline">eurofly87@gmail.com</a></p>
+    </div>
+  </footer>
+
+  <script>
+    let inquiryMode = "Candidate Trade Test";
+
+    // 1. 3D Mouse Tilt + Glossy Shine Effect on Cards
+    document.querySelectorAll(".tilt-card").forEach(card => {
+      card.addEventListener("mousemove", (e) => {
+        const rect = card.getBoundingClientRect();
+        const x = e.clientX - rect.left;
+        const y = e.clientY - rect.top;
+        const rx = ((y - rect.height / 2) / rect.height) * -10;
+        const ry = ((x - rect.width / 2) / rect.width) * 10;
+        card.style.transform = `perspective(900px) rotateX(${rx}deg) rotateY(${ry}deg) scale3d(1.02, 1.02, 1.02)`;
+        card.style.setProperty("--mx", `${(x / rect.width) * 100}%`);
+        card.style.setProperty("--my", `${(y / rect.height) * 100}%`);
+      });
+      card.addEventListener("mouseleave", () => {
+        card.style.transform = "perspective(900px) rotateX(0deg) rotateY(0deg) scale3d(1, 1, 1)";
+      });
+    });
+
+    // 2. Trade Filter Tabs
+    function filterTrades(cat, btn) {
+      document.querySelectorAll(".trade-tab").forEach(b => {
+        b.className = "trade-tab bg-white/10 text-slate-300 hover:bg-white/20 text-xs font-bold px-4 py-2.5 rounded-full cursor-pointer transition";
+      });
+      if (btn) btn.className = "trade-tab bg-flare text-white text-xs font-bold px-4 py-2.5 rounded-full cursor-pointer transition";
+      document.querySelectorAll(".trade-card").forEach(card => {
+        card.style.display = (cat === "All" || card.dataset.cat === cat) ? "block" : "none";
+      });
+    }
+
+    function selectTrade(trade) {
+      document.getElementById("f-trade").value = trade;
+      document.getElementById("register").scrollIntoView({ behavior: "smooth" });
+    }
+
+    function setMode(mode, btn) {
+      document.querySelectorAll(".mode-btn").forEach(b => {
+        b.className = "mode-btn flex-1 text-slate-300 text-xs sm:text-sm font-bold py-2.5 rounded-lg cursor-pointer transition";
+      });
+      btn.className = "mode-btn flex-1 bg-flare text-white text-xs sm:text-sm font-bold py-2.5 rounded-lg cursor-pointer transition";
+      if (mode === "agency") {
+        inquiryMode = "HR Agency / Employer";
+        document.getElementById("form-title").textContent = "Book Client Delegation / Bulk Drive";
+        document.getElementById("form-subtitle").textContent = "Schedule interview rooms & trade test bays at Baitalpur Centre.";
+        document.getElementById("f-trade").placeholder = "Trades Needed (e.g., 40 Welders, 20 Electricians)";
+      } else {
+        inquiryMode = "Candidate Trade Test";
+        document.getElementById("form-title").textContent = "Book Your Trade Test Slot";
+        document.getElementById("form-subtitle").textContent = "Send your trade details directly to our Deoria assessment desk.";
+        document.getElementById("f-trade").placeholder = "Trade (e.g., 6G Welder, Electrician)";
+      }
+    }
+
+    function submitForm(e) {
+      e.preventDefault();
+      const subject = `${inquiryMode} — ${document.getElementById("f-trade").value} (${document.getElementById("f-name").value})`;
+      const body = `Type: ${inquiryMode}\nName: ${document.getElementById("f-name").value}\nPhone: ${document.getElementById("f-phone").value}\nTrade: ${document.getElementById("f-trade").value}\n${document.getElementById("f-region").value}\nNotes: ${document.getElementById("f-notes").value}`;
+      document.getElementById("form-success").classList.remove("hidden");
+      window.location.href = `mailto:eurofly87@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    }
+
+    // 3. Scroll Reveal & Counters
+    const revObs = new IntersectionObserver((entries) => {
+      entries.forEach(en => {
+        if (en.isIntersecting) {
+          en.target.classList.add("visible");
+          revObs.unobserve(en.target);
+        }
+      });
+    }, { threshold: 0.1 });
+    document.querySelectorAll(".reveal").forEach(el => revObs.observe(el));
+
+    const cntObs = new IntersectionObserver((entries) => {
+      entries.forEach(en => {
+        if (!en.isIntersecting) return;
+        const el = en.target, target = +el.dataset.target;
+        let cur = 0, step = Math.max(1, Math.ceil(target / 30));
+        const t = setInterval(() => {
+          cur += step;
+          if (cur >= target) { el.textContent = target; clearInterval(t); }
+          else el.textContent = cur;
+        }, 30);
+        cntObs.unobserve(el);
+      });
+    }, { threshold: 0.3 });
+    document.querySelectorAll(".counter").forEach(el => cntObs.observe(el));
+
+    // 4. Hero Floating Welding Sparks Animation
+    const sCanvas = document.getElementById("spark-canvas");
+    const sCtx = sCanvas.getContext("2d");
+    let sparks = [];
+    function resizeSparks() {
+      sCanvas.width = sCanvas.offsetWidth;
+      sCanvas.height = sCanvas.offsetHeight;
+    }
+    window.addEventListener("resize", resizeSparks);
+    resizeSparks();
+    for (let i = 0; i < 40; i++) {
+      sparks.push({
+        x: Math.random() * sCanvas.width,
+        y: Math.random() * sCanvas.height,
+        vx: (Math.random() - 0.3) * 1.4,
+        vy: -Math.random() * 1.5 - 0.3,
+        r: Math.random() * 2.2 + 0.8,
+        a: Math.random() * 0.7 + 0.2
+      });
+    }
+    function drawSparks() {
+      sCtx.clearRect(0, 0, sCanvas.width, sCanvas.height);
+      sparks.forEach(p => {
+        p.x += p.vx; p.y += p.vy;
+        if (p.y < 0 || p.x > sCanvas.width) { p.x = Math.random() * sCanvas.width; p.y = sCanvas.height; }
+        sCtx.beginPath();
+        sCtx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+        sCtx.fillStyle = `rgba(251, 146, 60, ${p.a})`;
+        sCtx.fill();
+      });
+      requestAnimationFrame(drawSparks);
+    }
+    drawSparks();
+
+    // 5. Global Flight-Arc Network Animation (India -> Gulf & Europe)
+    const gCanvas = document.getElementById("globe-canvas");
+    const gCtx = gCanvas.getContext("2d");
+    function resizeGlobe() {
+      gCanvas.width = gCanvas.offsetWidth;
+      gCanvas.height = gCanvas.offsetHeight;
+    }
+    window.addEventListener("resize", resizeGlobe);
+    resizeGlobe();
+    let progress = 0;
+    const targets = [
+      { x: 0.62, y: 0.42 }, // Gulf
+      { x: 0.56, y: 0.32 }, // Riyadh
+      { x: 0.46, y: 0.24 }, // Europe
+      { x: 0.39, y: 0.21 }  // Western Europe
+    ];
+    function drawArcs() {
+      gCtx.clearRect(0, 0, gCanvas.width, gCanvas.height);
+      const ox = gCanvas.width * 0.72, oy = gCanvas.height * 0.54;
+      progress = (progress + 0.008) % 1;
+
+      targets.forEach((t, idx) => {
+        const tx = gCanvas.width * t.x, ty = gCanvas.height * t.y;
+        const cx = (ox + tx) / 2, cy = Math.min(oy, ty) - 90;
+
+        gCtx.beginPath();
+        gCtx.moveTo(ox, oy);
+        gCtx.quadraticCurveTo(cx, cy, tx, ty);
+        gCtx.strokeStyle = "rgba(56, 189, 248, 0.28)";
+        gCtx.lineWidth = 1.5;
+        gCtx.stroke();
+
+        const p = (progress + idx * 0.25) % 1;
+        const px = (1 - p) * (1 - p) * ox + 2 * (1 - p) * p * cx + p * p * tx;
+        const py = (1 - p) * (1 - p) * oy + 2 * (1 - p) * p * cy + p * p * ty;
+
+        gCtx.beginPath();
+        gCtx.arc(px, py, 3.5, 0, Math.PI * 2);
+        gCtx.fillStyle = "#FB923C";
+        gCtx.fill();
+
+        gCtx.beginPath();
+        gCtx.arc(tx, ty, 4, 0, Math.PI * 2);
+        gCtx.fillStyle = "rgba(56, 189, 248, 0.75)";
+        gCtx.fill();
+      });
+      requestAnimationFrame(drawArcs);
+    }
+    drawArcs();
+  </script>
+</body>
+</html>
