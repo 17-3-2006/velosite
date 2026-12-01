@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>EUROFLY Test &amp; Training Centre | Trade Testing &amp; Skilled Workforce Assessment</title>
+<meta name="description" content="Trade testing, technical skill assessment and overseas recruitment support for skilled Indian professionals.">
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<style>
+:root{--navy:#071B33;--blue:#123B63;--gold:#D6AC55;--grey:#F4F6F8;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{font-family:Georgia,'Times New Roman',serif;background:var(--navy);color:#fff;margin:0}
+.sans,button,input,select,textarea,nav{font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif}
+h1,h2,h3{font-family:Georgia,serif}
+.gold{color:var(--gold)}.bg-gold{background:var(--gold)}
+.btn{display:inline-block;padding:.85rem 1.5rem;border-radius:.4rem;font-weight:600;font-size:.9rem;transition:.25s;cursor:pointer;border:1px solid var(--gold)}
+.btn-g{background:var(--gold);color:var(--navy)}.btn-g:hover{background:#fff;transform:translateY(-2px)}
+.btn-o{color:var(--gold)}.btn-o:hover{background:var(--gold);color:var(--navy);transform:translateY(-2px)}
+.glass{background:rgba(255,255,255,.06);backdrop-filter:blur(14px);border:1px solid rgba(214,172,85,.25);border-radius:1rem}
+.light{background:var(--grey);color:var(--navy)}
+.rv{opacity:0;transform:translateY(32px);transition:.8s}.rv.in{opacity:1;transform:none}
+.ph{position:relative;background-size:cover;background-position:center;overflow:hidden}
+.ph::after{content:"";position:absolute;inset:0;background:linear-gradient(160deg,rgba(7,27,51,.1),rgba(7,27,51,.65))}
+.ph span{position:absolute;z-index:1;inset:0;display:grid;place-items:center;font-size:3rem}
+.card{transform-style:preserve-3d;transition:transform .15s,box-shadow .3s;background:#fff;color:var(--navy);border-radius:1rem;overflow:hidden;box-shadow:0 10px 30px rgba(7,27,51,.12)}
+.card:hover{box-shadow:0 20px 45px rgba(7,27,51,.3)}
+.hero{min-height:100vh;background:radial-gradient(circle at 75% 40%,#123B63 0,#071B33 60%);position:relative;overflow:hidden}
+.hero-bg{position:absolute;inset:0;background-size:cover;background-position:center;opacity:.35}
+.scene{perspective:900px;width:min(380px,80vw);height:min(380px,80vw);margin:auto}
+.ring{position:absolute;inset:0;border:2px solid var(--gold);border-radius:50%;animation:spin 18s linear infinite;transform-style:preserve-3d}
+.ring:nth-child(2){inset:12%;animation-duration:12s;animation-direction:reverse;border-style:dashed;border-color:#6fa3d8}
+.ring:nth-child(3){inset:26%;animation-duration:9s;border-radius:18%}
+@keyframes spin{from{transform:rotateX(65deg) rotateZ(0)}to{transform:rotateX(65deg) rotateZ(360deg)}}
+.core{position:absolute;inset:38%;background:linear-gradient(135deg,var(--gold),#8a6a22);transform:rotate(45deg);border-radius:12%;box-shadow:0 0 60px rgba(214,172,85,.6);animation:fl 4s ease-in-out infinite}
+@keyframes fl{50%{transform:rotate(45deg) translateY(-14px)}}
+.route{stroke-dasharray:6 6;animation:dash 1.5s linear infinite}@keyframes dash{to{stroke-dashoffset:-24}}
+.pulse{animation:pu 2s ease-out infinite;transform-origin:center;transform-box:fill-box}@keyframes pu{from{opacity:.9;transform:scale(1)}to{opacity:0;transform:scale(3)}}
+input,select,textarea{width:100%;padding:.7rem .8rem;border:1px solid #c9d2dc;border-radius:.4rem;color:var(--navy);background:#fff;font-size:.9rem}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--gold);border-color:var(--gold)}
+label{font-size:.8rem;font-weight:600;display:block;margin-bottom:.25rem}
+.hp{position:absolute;left:-9999px}
+nav.solid{background:var(--navy);box-shadow:0 4px 20px rgba(0,0,0,.4)}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style></head>
+<body>
+<nav id="nav" class="fixed top-0 inset-x-0 z-50 transition-all duration-300" style="padding-top:env(safe-area-inset-top,0px)">
+ <div class="max-w-7xl mx-auto px-5 h-16 flex items-center justify-between">
+  <a href="#home" class="flex items-center gap-2" aria-label="EUROFLY home">
+   <svg width="34" height="34" viewBox="0 0 40 40"><path d="M20 2 38 12v16L20 38 2 28V12z" fill="none" stroke="#D6AC55" stroke-width="2"/><path d="M12 14h16M12 20h12M12 26h16" stroke="#D6AC55" stroke-width="3" stroke-linecap="round"/></svg>
+   <span class="text-xl font-bold tracking-[.25em]">EURO<span class="gold">FLY</span></span></a>
+  <div id="links" class="hidden lg:flex gap-6 text-sm"></div>
+  <div class="hidden lg:flex gap-2"><a href="#candidates" class="btn btn-g !py-2 !px-4 !text-xs">Candidate Registration</a><a href="#employers" class="btn btn-o !py-2 !px-4 !text-xs">Partner With Us</a></div>
+  <button id="mb" class="lg:hidden text-2xl" aria-label="Menu">☰</button>
+ </div>
+ <div id="mm" class="hidden lg:hidden bg-[#071B33] px-5 pb-4 flex-col gap-3 text-sm"></div>
+</nav>
+
+<header id="home" class="hero flex items-center">
+ <div class="hero-bg" data-img="hero"></div>
+ <div class="relative max-w-7xl mx-auto px-5 pt-24 pb-16 grid lg:grid-cols-2 gap-10 items-center">
+  <div class="rv">
+   <p class="sans gold tracking-[.3em] text-xs mb-4">TESTING SKILLS · BUILDING CAREERS</p>
+   <h1 class="text-4xl md:text-6xl font-bold leading-tight">INDIA’S SKILLED WORKFORCE. <span class="gold">THE WORLD’S OPPORTUNITIES.</span></h1>
+   <p class="sans text-lg mt-5 text-white/90">Professional Trade Testing, Technical Skill Assessment &amp; Overseas Recruitment Support.</p>
+   <p class="sans mt-3 text-white/70 max-w-xl">Connecting skilled Indian professionals with international employment opportunities through technical assessment, practical testing and professional workforce solutions.</p>
+   <div class="mt-8 flex flex-wrap gap-3"><a href="#candidates" class="btn btn-g">Register as a Candidate</a><a href="#employers" class="btn btn-o">Partner With EUROFLY</a></div>
+  </div>
+  <div class="scene relative" aria-hidden="true"><div class="ring"></div><div class="ring"></div><div class="ring"></div><div class="core"></div></div>
+ </div>
+</header>
+
+<section id="about" class="light py-24"><div class="max-w-7xl mx-auto px-5 grid lg:grid-cols-2 gap-12 items-center">
+ <div class="rv"><p class="sans text-xs tracking-[.3em] text-[#a8842f] mb-3">ABOUT EUROFLY</p>
+  <h2 class="text-3xl md:text-4xl font-bold">Building Global Opportunities Through Skilled Talent.</h2>
+  <p class="sans mt-5 text-slate-600">EUROFLY TEST &amp; TRAINING CENTRE PRIVATE LIMITED is focused on technical skill assessment, practical trade testing and workforce development for international employment requirements.</p>
+  <p class="sans mt-3 text-slate-600">Our objective is to help skilled professionals demonstrate their technical capabilities while supporting overseas recruitment agencies and employers in identifying suitable talent.</p>
+  <div class="grid grid-cols-2 gap-3 mt-6 sans text-sm font-semibold" id="pillars"></div></div>
+ <div class="rv ph rounded-2xl h-96 shadow-2xl" data-img="about" style="background-image:linear-gradient(135deg,#123B63,#071B33)"><span>🏗️</span></div>
+</div></section>
+
+<section id="trades" class="py-24 bg-[#0b2542]"><div class="max-w-7xl mx-auto px-5">
+ <div class="rv text-center"><p class="sans gold text-xs tracking-[.3em] mb-3">OUR TECHNICAL TRADES</p><h2 class="text-3xl md:text-4xl font-bold">Skills We Assess Across Four Sectors</h2></div>
+ <div id="filters" class="flex flex-wrap justify-center gap-2 mt-8 sans text-sm"></div>
+ <div id="grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 mt-10"></div>
+</div></section>
+
+<section id="testing" class="light py-24"><div class="max-w-7xl mx-auto px-5">
+ <div class="rv max-w-2xl"><p class="sans text-xs tracking-[.3em] text-[#a8842f] mb-3">TRADE TESTING</p><h2 class="text-3xl md:text-4xl font-bold">Practical Skills. Professional Assessment.</h2>
+ <p class="sans mt-3 text-slate-600">Proposed testing and assessment services. Click a service to read more.</p></div>
+ <div id="svc" class="grid md:grid-cols-3 gap-5 mt-10 sans"></div>
+ <p class="sans text-xs text-slate-500 mt-6">EUROFLY does not claim accreditation, government approval or international certification unless officially confirmed.</p>
+</div></section>
+
+<section id="employers" class="py-24"><div class="max-w-7xl mx-auto px-5 grid lg:grid-cols-2 gap-12">
+ <div class="rv"><p class="sans gold text-xs tracking-[.3em] mb-3">FOR INTERNATIONAL EMPLOYERS</p>
+  <h2 class="text-3xl md:text-4xl font-bold">Your Trusted Partner for Skilled Workforce Assessment in India.</h2>
+  <p class="sans mt-4 text-white/75">EUROFLY aims to support international recruitment partners by facilitating skilled workforce identification, technical trade assessment and candidate evaluation.</p>
+  <ul class="sans mt-6 grid sm:grid-cols-2 gap-2 text-sm" id="empl"></ul>
+  <a href="#emp-form" class="btn btn-g mt-8">Discuss a Recruitment Partnership</a></div>
+ <div class="rv glass p-6 sans" id="emp-form"><h3 class="font-bold text-xl mb-4">Employer / Agency Enquiry</h3><form data-form="employer" novalidate></form></div>
+</div></section>
+
+<section id="candidates" class="light py-24"><div class="max-w-7xl mx-auto px-5 grid lg:grid-cols-2 gap-12">
+ <div class="rv"><p class="sans text-xs tracking-[.3em] text-[#a8842f] mb-3">FOR JOB CANDIDATES</p>
+  <h2 class="text-3xl md:text-4xl font-bold">Your Skills Can Take You Around the World.</h2>
+  <p class="sans mt-4 text-slate-600">Are you a skilled professional looking for international career opportunities? Register your details and let our team understand your technical experience and employment interests.</p>
+  <div id="cats" class="flex flex-wrap gap-2 mt-6 sans text-sm"></div>
+  <p class="sans text-xs text-slate-500 mt-6">Please do not share passport numbers or scans here. We only ask whether a passport is available.</p></div>
+ <div class="rv bg-white rounded-2xl p-6 shadow-xl sans"><h3 class="font-bold text-xl mb-4">Candidate Registration</h3><form data-form="candidate" novalidate></form></div>
+</div></section>
+
+<section id="world" class="py-24"><div class="max-w-5xl mx-auto px-5 text-center rv">
+ <p class="sans gold text-xs tracking-[.3em] mb-3">INTERNATIONAL OPPORTUNITIES</p>
+ <h2 class="text-3xl md:text-4xl font-bold">Connecting Indian Skills With Global Opportunities.</h2>
+ <svg viewBox="380 60 260 130" class="w-full mt-8 glass" role="img" aria-label="Map of target markets connected to India">
+  <defs><pattern id="d" width="5" height="5" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".6" fill="#2a5a8a"/></pattern></defs>
+  <rect x="380" y="60" width="260" height="130" fill="url(#d)" opacity=".7"/>
+  <g id="mapg"></g></svg>
+ <div id="mk" class="flex flex-wrap justify-center gap-2 mt-6 sans text-sm"></div>
+ <p class="sans text-xs text-white/50 mt-5">Target markets only. This does not imply confirmed recruitment partnerships or guaranteed job placement.</p>
+</div></section>
+
+<section id="leaders" class="light py-24"><div class="max-w-5xl mx-auto px-5 text-center">
+ <h2 class="rv text-3xl md:text-4xl font-bold">Leadership &amp; Management</h2>
+ <div class="grid sm:grid-cols-3 gap-6 mt-10" id="lead"></div>
+</div></section>
+
+<section id="contact" class="py-24"><div class="max-w-7xl mx-auto px-5 grid lg:grid-cols-2 gap-12">
+ <div class="rv"><p class="sans gold text-xs tracking-[.3em] mb-3">CONTACT US</p>
+  <h2 class="text-3xl md:text-4xl font-bold">Let’s Build a Skilled Workforce Together.</h2>
+  <address class="sans not-italic mt-6 text-white/80 leading-relaxed"><b class="text-white">EUROFLY TEST &amp; TRAINING CENTRE PRIVATE LIMITED</b><br>Gobindpur, Baitalpur, Barpar, Deoria Sadar,<br>Deoria, Uttar Pradesh – 274201, India.<br><a class="gold underline" href="mailto:eurofly87@gmail.com">eurofly87@gmail.com</a></address>
+  <a class="btn btn-o mt-6" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Gobindpur+Baitalpur+Barpar+Deoria+Uttar+Pradesh+274201">Open in Google Maps</a>
+  <div class="glass mt-6 h-40 grid place-items-center sans text-white/60 text-sm">Map embed goes here once the verified location is confirmed</div></div>
+ <div class="rv glass p-6 sans"><h3 class="font-bold text-xl mb-4">General Enquiry</h3><form data-form="contact" novalidate></form></div>
+</div></section>
+
+<footer class="bg-[#04111f] pt-14 pb-8 sans text-sm text-white/70"><div class="max-w-7xl mx-auto px-5 grid md:grid-cols-4 gap-8">
+ <div class="md:col-span-2"><div class="text-xl font-bold tracking-[.25em] text-white">EURO<span class="gold">FLY</span></div>
+  <p class="mt-3 max-w-sm">Testing Skills. Building Careers. Connecting Global Opportunities.</p><p class="mt-3 text-xs">CIN: U78100UP2026PTC254303</p></div>
+ <div><b class="text-white">Explore</b><ul class="mt-3 space-y-2"><li><a href="#trades">Our Trades</a></li><li><a href="#candidates">Candidate Registration</a></li><li><a href="#employers">Employer Partnerships</a></li><li><a href="#contact">Contact</a></li></ul></div>
+ <div><b class="text-white">Contact</b><p class="mt-3">Deoria, Uttar Pradesh – 274201<br><a href="mailto:eurofly87@gmail.com">eurofly87@gmail.com</a></p><p class="mt-3"><a href="#">Privacy Policy</a> · <a href="#">Terms &amp; Conditions</a></p></div>
+</div><p class="max-w-7xl mx-auto px-5 mt-10 pt-6 border-t border-white/10 text-xs">© 2026 EUROFLY TEST &amp; TRAINING CENTRE PRIVATE LIMITED. All Rights Reserved.</p></footer>
+
+<script>
+/* ===== CONFIG: set these before going live ===== */
+const ENDPOINT = "";            // your backend URL that stores submissions + emails eurofly87@gmail.com
+const IMAGES = {};              // e.g. {hero:"data:image/jpeg;base64,...", about:"...", "TIG Welders":"..."}
+/* =============================================== */
+const $=(s,r=document)=>r.querySelector(s);
+const NAV=[["home","Home"],["about","About Us"],["trades","Our Trades"],["testing","Trade Testing"],["employers","For Employers"],["candidates","Candidates"],["contact","Contact Us"]];
+const nl=NAV.map(([i,t])=>`<a class="hover:text-[#D6AC55] transition" href="#${i}">${t}</a>`).join("");
+$("#links").innerHTML=nl;$("#mm").innerHTML=nl+`<a class="btn btn-g text-center" href="#candidates">Candidate Registration</a>`;
+$("#mb").onclick=()=>{const m=$("#mm");m.classList.toggle("hidden");m.classList.toggle("flex")};
+$("#mm").onclick=e=>{if(e.target.tagName==="A"){$("#mm").classList.add("hidden");$("#mm").classList.remove("flex")}};
+const sc=()=>$("#nav").classList.toggle("solid",scrollY>40);addEventListener("scroll",sc);sc();
+$("#pillars").innerHTML=["Professional trade assessment","Technical skill development","Workforce evaluation","International recruitment support"].map(t=>`<div class="border-l-4 border-[#D6AC55] bg-white p-3 rounded shadow-sm">${t}</div>`).join("");
+
+const T={"Mechanical & Piping":[["TIG Welders","🔥","Precision welding of thin and critical joints."],["ARC Welders","⚡","Stick welding for structural and general fabrication."],["MIG Welders","🔧","Wire-feed welding for production fabrication."],["3G / 6G Welders","🛠️","Position welding on plate and pipe."],["Pipe Fitters","🔩","Pipe layout, fitting and installation."],["Fabricators","🏭","Cutting, forming and assembling metal structures."]],
+"MEP & Technical":[["Electricians","💡","Wiring, installation and fault-finding."],["Industrial Electricians","🔌","Panels, motors and industrial systems."],["Plumbers","🚰","Water supply, drainage and sanitary systems."],["HVAC Technicians","❄️","Installation and servicing of cooling and ventilation."],["Ducting Technicians","🌀","Duct fabrication and installation."]],
+"Civil & Infrastructure":[["Steel Fixers","🏗️","Reinforcement bar cutting, bending and fixing."],["Masons","🧱","Block, brick and plaster work."],["Shuttering Carpenters","🪚","Formwork for concrete structures."],["Scaffolders","🪜","Safe scaffold erection and dismantling."],["Riggers","⛓️","Rigging and lifting of heavy loads."]],
+"Logistics & Operations":[["Heavy Vehicle Drivers","🚛","Safe operation of heavy transport vehicles."],["Crane Operators","🏗️","Operation of mobile and tower cranes."],["Excavator Operators","🚜","Earthmoving and excavation equipment."]]};
+const cats=Object.keys(T);let cur="All";
+$("#filters").innerHTML=["All",...cats].map(c=>`<button class="px-4 py-2 rounded-full border border-[#D6AC55]/50 transition" data-c="${c}">${c}</button>`).join("");
+$("#cats").innerHTML=cats.map(c=>`<span class="px-3 py-1 rounded-full bg-white border border-[#D6AC55]">${c}</span>`).join("");
+function draw(){
+ document.querySelectorAll("#filters button").forEach(b=>{const a=b.dataset.c===cur;b.style.background=a?"#D6AC55":"transparent";b.style.color=a?"#071B33":"#fff"});
+ let h="";for(const c of cats)if(cur==="All"||cur===c)for(const [n,e,d] of T[c])h+=`<article class="card rv in" data-tilt>
+  <div class="ph h-44" data-img="${n}" style="background-image:linear-gradient(135deg,#123B63,#071B33)"><span>${e}</span></div>
+  <div class="p-5 sans"><p class="text-[10px] tracking-widest text-[#a8842f] uppercase">${c}</p><h3 class="font-bold text-lg mt-1">${n}</h3><p class="text-sm text-slate-600 mt-1">${d}</p>
+  <div class="flex gap-2 mt-4"><button class="btn btn-o !py-2 !px-3 !text-xs !text-[#123B63] !border-[#123B63] hover:!bg-[#123B63] hover:!text-white" onclick="alert('${n}: detailed trade profile coming soon.')">View Details</button>
+  <a href="#candidates" class="btn btn-g !py-2 !px-3 !text-xs" onclick="pick('${n}')">Register for Assessment</a></div></div></article>`;
+ $("#grid").innerHTML=h;img();tilt()}
+$("#filters").onclick=e=>{if(e.target.dataset.c){cur=e.target.dataset.c;draw()}};
+function img(){document.querySelectorAll("[data-img]").forEach(el=>{const u=IMAGES[el.dataset.img];if(u){el.style.backgroundImage=`url("${u}")`;const s=el.querySelector("span");if(s)s.style.display="none"}})}
+function tilt(){document.querySelectorAll("[data-tilt]").forEach(c=>{c.onmousemove=e=>{const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.transform=`perspective(700px) rotateY(${x*10}deg) rotateX(${-y*10}deg)`};c.onmouseleave=()=>c.style.transform=""})}
+
+const S=[["Practical trade skill assessment","Candidates perform real tasks of their trade under observation."],["Welding performance evaluation","Joint quality and technique reviewed against the trade requirement."],["Technical competency testing","Questions on tools, safety, drawings and procedures."],["Equipment handling assessment","Safe and correct operation of tools and machinery."],["Candidate skill grading","A clear skill level recorded for each candidate."],["Video-based assessment documentation","Test performance recorded to support employer review."]];
+$("#svc").innerHTML=S.map(([t,d],i)=>`<button class="rv text-left bg-white rounded-xl p-5 border-t-4 border-[#D6AC55] shadow hover:-translate-y-1 transition" onclick="this.querySelector('p').classList.toggle('hidden')"><span class="text-xs text-[#a8842f]">0${i+1}</span><h3 class="font-bold mt-1">${t} <span class="float-right">+</span></h3><p class="hidden mt-2 text-sm text-slate-600">${d}</p></button>`).join("");
+$("#empl").innerHTML=["Trade test coordination","Candidate screening","Practical skill evaluation","Assessment documentation","Recruitment coordination","Employer and agency partnerships"].map(t=>`<li class="flex gap-2"><span class="gold">◆</span>${t}</li>`).join("");
+
+const M=[["United Arab Emirates",520,147],["Saudi Arabia",498,150],["Qatar",517,143],["Oman",530,156],["Kuwait",505,135],["Europe",422,89]],IN=[586,141];
+$("#mapg").innerHTML=M.map(([n,x,y],i)=>{const cy=Math.min(y,IN[1])-18-(i%3)*4;return `<path class="route" d="M${IN[0]} ${IN[1]} Q${(x+IN[0])/2} ${cy} ${x} ${y}" fill="none" stroke="#D6AC55" stroke-width=".8" opacity=".8"/><circle class="pulse" cx="${x}" cy="${y}" r="2" fill="#D6AC55"/><circle cx="${x}" cy="${y}" r="1.8" fill="#D6AC55"><title>${n}</title></circle>`}).join("")+`<circle cx="${IN[0]}" cy="${IN[1]}" r="3" fill="#fff" stroke="#D6AC55"/><text x="${IN[0]+5}" y="${IN[1]+9}" font-size="6" fill="#fff" font-family="sans-serif">India</text>`;
+$("#mk").innerHTML=M.map(([n])=>`<span class="glass px-4 py-1.5">📍 ${n}</span>`).join("");
+$("#lead").innerHTML=[["Akhilesh Chaurasia","Managing Director"],["Km Priyanka Chaurasiya","Managing Director"],["Sandeep Chaurasiya","Director"]].map(([n,r])=>`<div class="rv bg-white rounded-2xl p-6 shadow-lg"><div class="mx-auto w-28 h-28 rounded-full grid place-items-center text-3xl font-bold" style="background:linear-gradient(135deg,#123B63,#071B33);color:#D6AC55;border:3px solid #D6AC55">${n.split(" ").map(w=>w[0]).filter((_,i,a)=>i==0||i==a.length-1).join("")}</div><h3 class="font-bold mt-4">${n}</h3><p class="sans text-sm text-[#a8842f]">${r}</p></div>`).join("");
+
+/* ---- forms ---- */
+const trades=Object.values(T).flat().map(t=>t[0]);
+const F={
+candidate:[["name","Full Name","text",1],["mobile","Mobile Number","tel",1],["email","Email Address","email",1],["location","Current Location","text",1],["trade","Trade / Profession","select",1,trades],["experience","Years of Experience","number",1],["passport","Passport Availability","select",1,["Yes","No","Applied"]],["country","Preferred Country","select",0,["UAE","Saudi Arabia","Qatar","Oman","Kuwait","Europe","Open to any"]],["info","Additional Information","textarea",0]],
+employer:[["agency","Agency Name","text",1],["country","Country","text",1],["contact","Contact Person","text",1],["email","Email","email",1],["phone","Phone","tel",1],["trades","Required Trades","text",1],["count","Number of Candidates","number",0],["message","Message","textarea",0]],
+contact:[["name","Name","text",1],["email","Email","email",1],["message","Message","textarea",1]]};
+document.querySelectorAll("form[data-form]").forEach(f=>{const k=f.dataset.form;
+ f.innerHTML=F[k].map(([n,l,t,r,o])=>`<div class="mb-3"><label for="${k}-${n}">${l}${r?" *":""}</label>`+(t==="select"?`<select id="${k}-${n}" name="${n}" ${r?"required":""}><option value="">Select</option>${o.map(x=>`<option>${x}</option>`).join("")}</select>`:t==="textarea"?`<textarea id="${k}-${n}" name="${n}" rows="3" ${r?"required":""}></textarea>`:`<input id="${k}-${n}" name="${n}" type="${t}" ${t==="number"?'min="0"':""} ${r?"required":""}>`)+`<p class="err text-xs text-red-500 mt-1" role="alert"></p></div>`).join("")+
+ `<input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true"><label class="!font-normal flex gap-2 items-start mb-4"><input type="checkbox" name="consent" class="!w-auto mt-1" required><span>I consent to EUROFLY storing my details to respond to this enquiry. *</span></label><button class="btn btn-g w-full" type="submit">Submit</button><p class="msg mt-3 text-sm" role="status" aria-live="polite"></p>`;
+ f.onsubmit=async e=>{e.preventDefault();let ok=true;const d={form:k};
+  f.querySelectorAll("[name]").forEach(i=>{if(i.name==="website"||i.name==="consent")return;const v=i.value.trim(),er=i.parentElement.querySelector(".err");let m="";if(i.required&&!v)m="Required";else if(i.type==="email"&&v&&!/^\S+@\S+\.\S+$/.test(v))m="Enter a valid email";else if(i.type==="tel"&&v&&!/^[+\d\s-]{8,15}$/.test(v))m="Enter a valid phone number";er.textContent=m;if(m)ok=false;d[i.name]=v});
+  const msg=$(".msg",f);if(!f.consent.checked){msg.textContent="Please accept the privacy consent.";msg.className="msg mt-3 text-sm text-red-500";return}
+  if(!ok||f.website.value)return;
+  if(!ENDPOINT){msg.textContent="Form validated, but the backend is not connected yet. Your details were not sent.";msg.className="msg mt-3 text-sm text-amber-500";return}
+  try{const r=await fetch(ENDPOINT,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(d)});if(!r.ok)throw 0;msg.textContent="Thank you. Your enquiry has been received.";msg.className="msg mt-3 text-sm text-green-600";f.reset()}catch{msg.textContent="Something went wrong. Please try again or email eurofly87@gmail.com.";msg.className="msg mt-3 text-sm text-red-500"}}});
+function pick(n){setTimeout(()=>{const s=$("#candidate-trade");if(s)s.value=n},300)}
+const io=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&e.target.classList.add("in")),{threshold:.12});
+document.querySelectorAll(".rv").forEach(e=>io.observe(e));
+draw();
+</script>
+</body></html>
